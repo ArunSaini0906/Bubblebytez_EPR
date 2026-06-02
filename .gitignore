@@ -1,0 +1,26 @@
+# Environment files
+.env
+*.local
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# Flutter/Dart generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# IDE/editor
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Android/iOS generated caches
+.gradle/
+**/Flutter/ephemeral/

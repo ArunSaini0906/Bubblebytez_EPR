@@ -1,0 +1,963 @@
+{
+  "project_title": "Bubblebytez Education System",
+  "generated_at": "2026-05-16T22:28:30",
+  "file_count": 562,
+  "language_counts": {
+    "Python": 78,
+    "TypeScript/TSX": 143,
+    "JavaScript/JSX": 28,
+    "Dart": 21,
+    "SQL": 27,
+    "YAML": 8,
+    "Dockerfiles": 3
+  },
+  "tech_stack": [
+    {
+      "name": "Python + FastAPI",
+      "reason": "main backend and AI service requirements"
+    },
+    {
+      "name": "SQLAlchemy ORM",
+      "reason": "runtime education data model"
+    },
+    {
+      "name": "PostgreSQL",
+      "reason": "Docker Compose database and SQL migrations"
+    },
+    {
+      "name": "React 18 + Vite + TypeScript",
+      "reason": "web dashboard package manifest"
+    },
+    {
+      "name": "Tailwind CSS + shadcn/Radix UI",
+      "reason": "component system and styling"
+    },
+    {
+      "name": "Recharts",
+      "reason": "analytics dashboards"
+    },
+    {
+      "name": "Zustand",
+      "reason": "auth, tenant, and theme stores"
+    },
+    {
+      "name": "TanStack Query",
+      "reason": "frontend data orchestration"
+    },
+    {
+      "name": "Playwright",
+      "reason": "browser automation and generated screenshots"
+    },
+    {
+      "name": "Vitest + jsdom",
+      "reason": "frontend unit test configuration"
+    },
+    {
+      "name": "Flutter + Dart",
+      "reason": "mobile app with Android, iOS, web, desktop targets"
+    },
+    {
+      "name": "go_router + Provider",
+      "reason": "mobile routing and auth state"
+    },
+    {
+      "name": "Flutter Secure Storage",
+      "reason": "mobile token/session persistence"
+    },
+    {
+      "name": "Node.js + Express",
+      "reason": "secondary API server scaffold"
+    },
+    {
+      "name": "JWT Authentication",
+      "reason": "access and refresh token flow"
+    },
+    {
+      "name": "Docker + Docker Compose",
+      "reason": "backend, frontend, AI, database stack"
+    },
+    {
+      "name": "Kubernetes manifests",
+      "reason": "deployment descriptors for backend and AI"
+    },
+    {
+      "name": "AI/ML Python stack",
+      "reason": "sklearn, numpy, pandas, spaCy, LangChain, OpenAI"
+    },
+    {
+      "name": "Supabase client",
+      "reason": "frontend integration package detected"
+    }
+  ],
+  "backend_requirements": [
+    "fastapi>=0.115.0,<1.0.0",
+    "uvicorn[standard]>=0.30.0,<1.0.0",
+    "SQLAlchemy>=2.0.0,<3.0.0",
+    "psycopg[binary]>=3.2.0,<4.0.0",
+    "python-jose[cryptography]>=3.3.0,<4.0.0",
+    "passlib[bcrypt]==1.7.4",
+    "bcrypt==4.0.1",
+    "pydantic>=2.8.0,<3.0.0",
+    "httpx>=0.27.0,<1.0.0"
+  ],
+  "ai_requirements": [
+    "fastapi>=0.115.0,<1.0.0",
+    "uvicorn[standard]>=0.30.0,<1.0.0",
+    "pydantic>=2.8.0,<3.0.0",
+    "numpy>=1.26.0,<3.0.0",
+    "spacy>=3.7.0,<4.0.0",
+    "httpx>=0.27.0,<1.0.0",
+    "openai>=1.50.0,<2.0.0",
+    "langchain>=0.3.0,<1.0.0",
+    "sentence-transformers>=3.0.0,<5.0.0",
+    "scikit-learn>=1.5.0,<2.0.0",
+    "pandas>=2.2.0,<3.0.0"
+  ],
+  "web_dependencies": [
+    "@capacitor/android",
+    "@capacitor/cli",
+    "@capacitor/core",
+    "@capacitor/ios",
+    "@eslint/js",
+    "@hookform/resolvers",
+    "@playwright/test",
+    "@radix-ui/react-accordion",
+    "@radix-ui/react-alert-dialog",
+    "@radix-ui/react-aspect-ratio",
+    "@radix-ui/react-avatar",
+    "@radix-ui/react-checkbox",
+    "@radix-ui/react-collapsible",
+    "@radix-ui/react-context-menu",
+    "@radix-ui/react-dialog",
+    "@radix-ui/react-dropdown-menu",
+    "@radix-ui/react-hover-card",
+    "@radix-ui/react-label",
+    "@radix-ui/react-menubar",
+    "@radix-ui/react-navigation-menu",
+    "@radix-ui/react-popover",
+    "@radix-ui/react-progress",
+    "@radix-ui/react-radio-group",
+    "@radix-ui/react-scroll-area",
+    "@radix-ui/react-select",
+    "@radix-ui/react-separator",
+    "@radix-ui/react-slider",
+    "@radix-ui/react-slot",
+    "@radix-ui/react-switch",
+    "@radix-ui/react-tabs",
+    "@radix-ui/react-toast",
+    "@radix-ui/react-toggle",
+    "@radix-ui/react-toggle-group",
+    "@radix-ui/react-tooltip",
+    "@supabase/supabase-js",
+    "@tailwindcss/typography",
+    "@tanstack/react-query",
+    "@testing-library/jest-dom",
+    "@testing-library/react",
+    "@types/node",
+    "@types/react",
+    "@types/react-dom",
+    "@vitejs/plugin-react-swc",
+    "autoprefixer",
+    "class-variance-authority",
+    "clsx",
+    "cmdk",
+    "date-fns",
+    "embla-carousel-react",
+    "eslint",
+    "eslint-plugin-react-hooks",
+    "eslint-plugin-react-refresh",
+    "framer-motion",
+    "globals",
+    "input-otp",
+    "jsdom",
+    "lovable-tagger",
+    "lucide-react",
+    "next-themes",
+    "postcss",
+    "react",
+    "react-day-picker",
+    "react-dom",
+    "react-hook-form",
+    "react-resizable-panels",
+    "react-router-dom",
+    "recharts",
+    "sonner",
+    "tailwind-merge",
+    "tailwindcss",
+    "tailwindcss-animate",
+    "typescript",
+    "typescript-eslint",
+    "vaul",
+    "vite",
+    "vitest",
+    "zod",
+    "zustand"
+  ],
+  "mobile_dependencies": {
+    "flutter": "",
+    "cupertino_icons": "^1.0.6",
+    "fl_chart": "^0.66.0",
+    "provider": "^6.1.1",
+    "go_router": "^13.0.0",
+    "http": "^1.2.2",
+    "flutter_secure_storage": "^9.2.2",
+    "flutter_svg": "^2.0.9",
+    "intl": "^0.19.0",
+    "shimmer": "^3.0.0",
+    "flutter_staggered_animations": "^1.1.1"
+  },
+  "node_api_dependencies": [
+    "bcrypt",
+    "cors",
+    "dotenv",
+    "express",
+    "jsonwebtoken",
+    "pg",
+    "zod"
+  ],
+  "tables": [
+    "schools",
+    "users",
+    "classes",
+    "sections",
+    "students",
+    "staff_profiles",
+    "staff_salary",
+    "expenses",
+    "scholarships",
+    "assets",
+    "ai_predictions",
+    "student_fees",
+    "payment_transactions",
+    "book_inventory",
+    "issue_return",
+    "app_settings",
+    "academic_years",
+    "notifications",
+    "audit_logs",
+    "timetables",
+    "exam_schedules",
+    "exams",
+    "marks",
+    "grading_rules",
+    "report_cards",
+    "homework",
+    "staff_attendance",
+    "student_attendance",
+    "staff_tasks",
+    "leave_requests",
+    "courses",
+    "enrollments",
+    "progress",
+    "transport_routes",
+    "student_locations",
+    "optimized_routes",
+    "analytics_events"
+  ],
+  "roles": [
+    "ACCOUNTANT",
+    "ADMIN",
+    "BUS_OPERATOR",
+    "HR",
+    "LIBRARIAN",
+    "MANAGEMENT",
+    "PARENT",
+    "PRINCIPAL",
+    "SECURITY_GUARD",
+    "STAFF",
+    "STUDENT",
+    "SUPER_ADMIN",
+    "TEACHER",
+    "TRANSPORT_MANAGER"
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/schools",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/schools",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/schools/{school_id}/portal",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "PUT",
+      "path": "/schools/{school_id}",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/schools/{school_id}/status",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "DELETE",
+      "path": "/schools/{school_id}",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/schools/{school_id}/admins",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/classes",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/classes",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/sections",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/sections",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/attendance/students",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/attendance/students",
+      "file": "backend\\main-backend\\app\\modules\\academics\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/ai/recommend",
+      "file": "backend\\main-backend\\app\\modules\\ai\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/ai/predict/student/{student_id}",
+      "file": "backend\\main-backend\\app\\modules\\ai\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/ai/assistant",
+      "file": "backend\\main-backend\\app\\modules\\ai\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/dashboard",
+      "file": "backend\\main-backend\\app\\modules\\analytics\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/analytics/dashboard",
+      "file": "backend\\main-backend\\app\\modules\\analytics\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/analytics/platform",
+      "file": "backend\\main-backend\\app\\modules\\analytics\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/analytics/operations",
+      "file": "backend\\main-backend\\app\\modules\\analytics\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/assets",
+      "file": "backend\\main-backend\\app\\modules\\assets\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/assets/analytics",
+      "file": "backend\\main-backend\\app\\modules\\assets\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/assets",
+      "file": "backend\\main-backend\\app\\modules\\assets\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/auth/register",
+      "file": "backend\\main-backend\\app\\modules\\auth\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "file": "backend\\main-backend\\app\\modules\\auth\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/auth/refresh",
+      "file": "backend\\main-backend\\app\\modules\\auth\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/courses",
+      "file": "backend\\main-backend\\app\\modules\\courses\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/courses",
+      "file": "backend\\main-backend\\app\\modules\\courses\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/courses/{course_id}",
+      "file": "backend\\main-backend\\app\\modules\\courses\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/enrollments",
+      "file": "backend\\main-backend\\app\\modules\\enrollments\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/enrollments",
+      "file": "backend\\main-backend\\app\\modules\\enrollments\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/progress",
+      "file": "backend\\main-backend\\app\\modules\\enrollments\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/progress",
+      "file": "backend\\main-backend\\app\\modules\\enrollments\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/finance/dashboard",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/finance/analytics",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/finance/expenses",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/finance/expenses",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/finance/fees",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/finance/fees/{fee_id}/collect",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/finance/my-fees",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/finance/payments/initiate",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/finance/payments/verify",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/finance/payments/webhook",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/finance/payments",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/finance/fees/{fee_id}/invoice.pdf",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/finance/payments/{transaction_id}/receipt.pdf",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/finance/payroll/generate",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/finance/payroll",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/finance/payslips/{salary_id}",
+      "file": "backend\\main-backend\\app\\modules\\finance\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/library/books",
+      "file": "backend\\main-backend\\app\\modules\\library\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/library/books",
+      "file": "backend\\main-backend\\app\\modules\\library\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/library/issues",
+      "file": "backend\\main-backend\\app\\modules\\library\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/library/issues",
+      "file": "backend\\main-backend\\app\\modules\\library\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/library/issues/{issue_id}/return",
+      "file": "backend\\main-backend\\app\\modules\\library\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/nlp/query",
+      "file": "backend\\main-backend\\app\\modules\\nlp\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/nlp/chat",
+      "file": "backend\\main-backend\\app\\modules\\nlp\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/portal/timetable",
+      "file": "backend\\main-backend\\app\\modules\\portal\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/portal/exams",
+      "file": "backend\\main-backend\\app\\modules\\portal\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/portal/homework",
+      "file": "backend\\main-backend\\app\\modules\\portal\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/portal/homework",
+      "file": "backend\\main-backend\\app\\modules\\portal\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/portal/notifications",
+      "file": "backend\\main-backend\\app\\modules\\portal\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/realtime/events",
+      "file": "backend\\main-backend\\app\\modules\\realtime\\router.py"
+    },
+    {
+      "method": "WEBSOCKET",
+      "path": "/realtime/ws",
+      "file": "backend\\main-backend\\app\\modules\\realtime\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/exams",
+      "file": "backend\\main-backend\\app\\modules\\reports\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/exams",
+      "file": "backend\\main-backend\\app\\modules\\reports\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/exams/{exam_id}/marks",
+      "file": "backend\\main-backend\\app\\modules\\reports\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/exams/{exam_id}/marks",
+      "file": "backend\\main-backend\\app\\modules\\reports\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/report-cards/generate",
+      "file": "backend\\main-backend\\app\\modules\\reports\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/report-cards",
+      "file": "backend\\main-backend\\app\\modules\\reports\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/report-cards/{card_id}/pdf",
+      "file": "backend\\main-backend\\app\\modules\\reports\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/settings",
+      "file": "backend\\main-backend\\app\\modules\\settings\\router.py"
+    },
+    {
+      "method": "PUT",
+      "path": "/settings/school",
+      "file": "backend\\main-backend\\app\\modules\\settings\\router.py"
+    },
+    {
+      "method": "PUT",
+      "path": "/settings/logo",
+      "file": "backend\\main-backend\\app\\modules\\settings\\router.py"
+    },
+    {
+      "method": "PUT",
+      "path": "/settings/roles-permissions",
+      "file": "backend\\main-backend\\app\\modules\\settings\\router.py"
+    },
+    {
+      "method": "PUT",
+      "path": "/settings/academic-year",
+      "file": "backend\\main-backend\\app\\modules\\settings\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/staff",
+      "file": "backend\\main-backend\\app\\modules\\staff\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/staff/attendance",
+      "file": "backend\\main-backend\\app\\modules\\staff\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/staff/tasks",
+      "file": "backend\\main-backend\\app\\modules\\staff\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/staff/leave",
+      "file": "backend\\main-backend\\app\\modules\\staff\\router.py"
+    },
+    {
+      "method": "PUT",
+      "path": "/staff/leave/{leave_id}",
+      "file": "backend\\main-backend\\app\\modules\\staff\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/staff/dashboard",
+      "file": "backend\\main-backend\\app\\modules\\staff\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/transport/routes",
+      "file": "backend\\main-backend\\app\\modules\\transport\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/transport/routes",
+      "file": "backend\\main-backend\\app\\modules\\transport\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/transport/locations",
+      "file": "backend\\main-backend\\app\\modules\\transport\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/transport/locations",
+      "file": "backend\\main-backend\\app\\modules\\transport\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/transport/optimize",
+      "file": "backend\\main-backend\\app\\modules\\transport\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/users/me",
+      "file": "backend\\main-backend\\app\\modules\\users\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/users",
+      "file": "backend\\main-backend\\app\\modules\\users\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/users",
+      "file": "backend\\main-backend\\app\\modules\\users\\router.py"
+    },
+    {
+      "method": "PATCH",
+      "path": "/users/{user_id}/status",
+      "file": "backend\\main-backend\\app\\modules\\users\\router.py"
+    },
+    {
+      "method": "PUT",
+      "path": "/users/{user_id}/password",
+      "file": "backend\\main-backend\\app\\modules\\users\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/users/{user_id}",
+      "file": "backend\\main-backend\\app\\modules\\users\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/workspace",
+      "file": "backend\\main-backend\\app\\modules\\workspace\\router.py"
+    },
+    {
+      "method": "POST",
+      "path": "/notifications",
+      "file": "backend\\main-backend\\app\\modules\\workspace\\router.py"
+    },
+    {
+      "method": "GET",
+      "path": "/audit-logs",
+      "file": "backend\\main-backend\\app\\modules\\workspace\\router.py"
+    }
+  ],
+  "app_routes": [
+    "/",
+    "/onboarding",
+    "/login",
+    "/signup",
+    "/forgot-password",
+    "/reset-password",
+    "/unauthorized",
+    "/chatbot",
+    "/super-admin",
+    "/super-admin/institutes",
+    "/principal",
+    "/management",
+    "/accountant",
+    "/hr",
+    "/librarian",
+    "/transport-manager",
+    "/security",
+    "/admin/library",
+    "/admin/students",
+    "/admin/students/class/:className",
+    "/admin/students/detail/:studentId",
+    "/admin/teachers",
+    "/admin/analytics",
+    "/admin/finance",
+    "/admin/finance/fees",
+    "/admin/finance/collection",
+    "/admin/finance/salaries",
+    "/admin/finance/expenses",
+    "/admin/finance/reports",
+    "/admin/staff",
+    "/admin/transport",
+    "/admin",
+    "/admin/students",
+    "/admin/students/class/:className",
+    "/admin/students/detail/:studentId",
+    "/admin/students/new",
+    "/admin/teachers",
+    "/admin/teachers/new",
+    "/admin/staff",
+    "/admin/staff/new",
+    "/admin/finance",
+    "/admin/finance/fees",
+    "/admin/finance/collection",
+    "/admin/finance/salaries",
+    "/admin/finance/expenses",
+    "/admin/finance/reports",
+    "/admin/liabilities",
+    "/admin/academics",
+    "/admin/transport",
+    "/admin/analytics",
+    "/admin/settings",
+    "/admin/billing",
+    "/teacher",
+    "/teacher/classes",
+    "/teacher/attendance",
+    "/teacher/assignments",
+    "/teacher/students",
+    "/teacher/students/class/:className",
+    "/teacher/students/detail/:studentId",
+    "/student",
+    "/student/attendance",
+    "/student/homework",
+    "/student/exams",
+    "/student/results",
+    "/student/timetable",
+    "/staff",
+    "/staff/transport",
+    "/staff/logistics",
+    "/staff/reports",
+    "/parent",
+    "/parent/attendance",
+    "/parent/fees",
+    "/parent/results",
+    "/parent/notifications",
+    "*"
+  ],
+  "mobile_routes": [
+    "/login",
+    "/admin/dashboard",
+    "/admin/students",
+    "/admin/teachers",
+    "/admin/staff",
+    "/admin/finance",
+    "/admin/library",
+    "/admin/transport",
+    "/admin/chatbot",
+    "/admin/reports",
+    "/portal/student",
+    "/portal/parent",
+    "/portal/teacher"
+  ],
+  "docker_services": [
+    "postgres",
+    "ai-service",
+    "backend",
+    "db-seed",
+    "frontend",
+    "postgres-data"
+  ],
+  "migrations": [
+    "database\\migrations\\001_roles.sql",
+    "database\\migrations\\002_users.sql",
+    "database\\migrations\\003_students.sql",
+    "database\\migrations\\004_teachers.sql",
+    "database\\migrations\\005_departments.sql",
+    "database\\migrations\\006_courses_subjects.sql",
+    "database\\migrations\\007_classes_enrollments.sql",
+    "database\\migrations\\008_attendance.sql",
+    "database\\migrations\\009_exams_marks.sql",
+    "database\\migrations\\010_fees_payments.sql",
+    "database\\migrations\\011_hr_payroll.sql",
+    "database\\migrations\\012_transport_library.sql",
+    "database\\migrations\\013_notifications_messages.sql",
+    "database\\migrations\\014_events.sql",
+    "database\\migrations\\015_ai_analytics.sql",
+    "database\\migrations\\016_production_erp.sql",
+    "database\\migrations\\017_privacy_reports_ai.sql",
+    "database\\migrations\\018_realtime_payments_analytics.sql",
+    "database\\migrations\\019_enterprise_finance_assets_ai.sql"
+  ],
+  "image_assets": [
+    "confusion_matrix.png",
+    "roc_curve.png",
+    "presentation_output\\assets\\diagrams\\ai_data_pipeline.png",
+    "presentation_output\\assets\\diagrams\\api_request_flow.png",
+    "presentation_output\\assets\\diagrams\\auth_security_flow.png",
+    "presentation_output\\assets\\diagrams\\database_er_overview.png",
+    "presentation_output\\assets\\diagrams\\deployment_map.png",
+    "presentation_output\\assets\\diagrams\\module_interaction.png",
+    "presentation_output\\assets\\diagrams\\system_architecture.png",
+    "presentation_output\\assets\\diagrams\\user_flow.png",
+    "presentation_output\\assets\\repo_images\\confusion_matrix.png",
+    "presentation_output\\assets\\repo_images\\logo.png",
+    "presentation_output\\assets\\repo_images\\mobile_logo.png",
+    "presentation_output\\assets\\repo_images\\roc_curve.png",
+    "presentation_output\\assets\\screenshots\\admin_dashboard.png",
+    "presentation_output\\assets\\screenshots\\analytics_dashboard.png",
+    "presentation_output\\assets\\screenshots\\finance_dashboard.png",
+    "presentation_output\\assets\\screenshots\\mobile_student_portal.png",
+    "presentation_output\\assets\\screenshots\\teacher_dashboard.png",
+    "presentation_output\\assets\\screenshots\\transport_optimization.png",
+    "presentation_output\\assets\\screenshots\\web_login.png",
+    "presentation_output\\assets\\slides\\slide_01.png",
+    "presentation_output\\assets\\slides\\slide_02.png",
+    "presentation_output\\assets\\slides\\slide_03.png",
+    "presentation_output\\assets\\slides\\slide_04.png",
+    "presentation_output\\assets\\slides\\slide_05.png",
+    "presentation_output\\assets\\slides\\slide_06.png",
+    "presentation_output\\assets\\slides\\slide_07.png",
+    "presentation_output\\assets\\slides\\slide_08.png",
+    "presentation_output\\assets\\slides\\slide_09.png",
+    "presentation_output\\assets\\slides\\slide_10.png",
+    "presentation_output\\assets\\slides\\slide_11.png",
+    "presentation_output\\assets\\slides\\slide_12.png",
+    "presentation_output\\assets\\slides\\slide_13.png",
+    "presentation_output\\assets\\slides\\slide_14.png",
+    "presentation_output\\assets\\slides\\slide_15.png",
+    "presentation_output\\assets\\slides\\slide_16.png",
+    "presentation_output\\assets\\slides\\slide_17.png",
+    "presentation_output\\assets\\slides\\slide_18.png",
+    "presentation_output\\assets\\slides\\slide_19.png",
+    "presentation_output\\assets\\slides\\slide_20.png",
+    "presentation_output\\assets\\slides\\slide_21.png",
+    "presentation_output\\assets\\slides\\slide_22.png",
+    "presentation_output\\assets\\slides\\slide_23.png",
+    "presentation_output\\assets\\slides\\slide_24.png",
+    "presentation_output\\assets\\slides\\slide_25.png",
+    "app\\public\\logo.png",
+    "app\\public\\placeholder.svg",
+    "app\\mobile-app\\assets\\logo.png",
+    "app\\mobile-app\\web\\icons\\Icon-192.png",
+    "app\\mobile-app\\web\\icons\\Icon-512 (2).png",
+    "app\\mobile-app\\web\\icons\\Icon-maskable-192.png",
+    "app\\mobile-app\\web\\icons\\Icon-maskable-512.png",
+    "app\\mobile-app\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_1024.png",
+    "app\\mobile-app\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_128.png",
+    "app\\mobile-app\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_16.png",
+    "app\\mobile-app\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_256.png",
+    "app\\mobile-app\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_32.png",
+    "app\\mobile-app\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_512.png",
+    "app\\mobile-app\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_64.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-1024x1024@1x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-20x20@1x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-20x20@2x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-20x20@3x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-29x29@1x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-29x29@2x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-29x29@3x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-40x40@1x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-40x40@2x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-40x40@3x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-60x60@2x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-60x60@3x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-76x76@1x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-76x76@2x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-83.5x83.5@2x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\LaunchImage.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\LaunchImage@2x.png",
+    "app\\mobile-app\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\LaunchImage@3x.png",
+    "app\\mobile-app\\android\\app\\src\\main\\res\\drawable\\logo.png",
+    "app\\mobile-app\\android\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher.png",
+    "app\\mobile-app\\android\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher.png",
+    "app\\mobile-app\\android\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher.png",
+    "app\\mobile-app\\android\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher.png",
+    "app\\mobile-app\\android\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.png"
+  ],
+  "video_assets": [],
+  "docs_summary": {
+    "readme_lines": 167,
+    "architecture_lines": 162,
+    "api_lines": 176
+  }
+}

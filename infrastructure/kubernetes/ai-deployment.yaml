@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: erp-ai
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: ai
+
+  template:
+    metadata:
+      labels:
+        app: ai
+
+    spec:
+      containers:
+        - name: ai
+          image: erp-ai:latest
+          ports:
+            - containerPort: 8000
